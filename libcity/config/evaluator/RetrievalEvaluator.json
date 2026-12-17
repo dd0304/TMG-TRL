@@ -1,0 +1,4 @@
+{
+  "topk": [1, 5, 10],
+  "save_modes": ["json"]
+}

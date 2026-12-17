@@ -1,0 +1,1 @@
+from libcity.model.trajectory_embedding.BERT import BERTCrossModalLM

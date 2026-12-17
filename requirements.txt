@@ -1,0 +1,14 @@
+# Install the CUDA-compatible PyTorch wheel separately if required.
+# Lower bounds are API requirements, not an exact historical environment lock.
+torch>=2.1
+numpy>=1.24,<3
+scipy>=1.10
+numba>=0.57
+pandas>=1.5
+scikit-learn>=1.2
+tensorboard>=2.12
+tqdm>=4.60
+matplotlib>=3.5
+sentence-transformers>=2.2
+transformers>=4.30,<5
+protobuf>=3.20,<7

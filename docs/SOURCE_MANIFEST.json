@@ -1,0 +1,427 @@
+[
+  {
+    "source": "libcity/config/config_parser.py",
+    "destination": "libcity/config/config_parser.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/config/task_config.json",
+    "destination": "libcity/config/task_config.json",
+    "changes": "none; Only final model task registration."
+  },
+  {
+    "source": "libcity/config/__init__.py",
+    "destination": "libcity/config/__init__.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/config/data/CrossModalDataset.json",
+    "destination": "libcity/config/data/CrossModalDataset.json",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/config/evaluator/RetrievalEvaluator.json",
+    "destination": "libcity/config/evaluator/RetrievalEvaluator.json",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/config/executor/CrossModalExecutor.json",
+    "destination": "libcity/config/executor/CrossModalExecutor.json",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/config/model/trajectory_embedding/BERTCrossModalLM.json",
+    "destination": "libcity/config/model/trajectory_embedding/BERTCrossModalLM.json",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/data/candidate_schema.py",
+    "destination": "libcity/data/candidate_schema.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/data/content_hash.py",
+    "destination": "libcity/data/content_hash.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/data/group_aware_sampler.py",
+    "destination": "libcity/data/group_aware_sampler.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/data/road_endpoint_relation.py",
+    "destination": "libcity/data/road_endpoint_relation.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/data/road_order_relation.py",
+    "destination": "libcity/data/road_order_relation.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/data/semantic_signature.py",
+    "destination": "libcity/data/semantic_signature.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/data/train_eval_eta.py",
+    "destination": "libcity/data/train_eval_eta.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/data/utils.py",
+    "destination": "libcity/data/utils.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/data/__init__.py",
+    "destination": "libcity/data/__init__.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/data/dataset/abstract_dataset.py",
+    "destination": "libcity/data/dataset/abstract_dataset.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/data/dataset/base_dataset.py",
+    "destination": "libcity/data/dataset/base_dataset.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/data/dataset/bertlm_contrastive_dataset.py",
+    "destination": "libcity/data/dataset/bertlm_contrastive_dataset.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/data/dataset/bertlm_contrastive_split_dataset.py",
+    "destination": "libcity/data/dataset/bertlm_contrastive_split_dataset.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/data/dataset/bertlm_dataset.py",
+    "destination": "libcity/data/dataset/bertlm_dataset.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/data/dataset/bert_vocab.py",
+    "destination": "libcity/data/dataset/bert_vocab.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/data/dataset/contrastive_split_dataset.py",
+    "destination": "libcity/data/dataset/contrastive_split_dataset.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/data/dataset/crossmodal_dataset.py",
+    "destination": "libcity/data/dataset/crossmodal_dataset.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/data/dataset/__init__.py",
+    "destination": "libcity/data/dataset/__init__.py",
+    "changes": "none; Register final dataset and required base classes only."
+  },
+  {
+    "source": "libcity/evaluator/abstract_evaluator.py",
+    "destination": "libcity/evaluator/abstract_evaluator.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/evaluator/retrieval_evaluator.py",
+    "destination": "libcity/evaluator/retrieval_evaluator.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/evaluator/__init__.py",
+    "destination": "libcity/evaluator/__init__.py",
+    "changes": "none; Register final evaluator only; downstream metrics are computed by final task helpers."
+  },
+  {
+    "source": "libcity/executor/abstract_executor.py",
+    "destination": "libcity/executor/abstract_executor.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/executor/bert_executor.py",
+    "destination": "libcity/executor/bert_executor.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/executor/candidate_executor.py",
+    "destination": "libcity/executor/candidate_executor.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/executor/candidate_profile.py",
+    "destination": "libcity/executor/candidate_profile.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/executor/contrastive_executor.py",
+    "destination": "libcity/executor/contrastive_executor.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/executor/contrastive_split_mlm_executor.py",
+    "destination": "libcity/executor/contrastive_split_mlm_executor.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/executor/contra_mlm_executor.py",
+    "destination": "libcity/executor/contra_mlm_executor.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/executor/crossmodal_executor.py",
+    "destination": "libcity/executor/crossmodal_executor.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/executor/local_alignment_hook.py",
+    "destination": "libcity/executor/local_alignment_hook.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/executor/scheduler.py",
+    "destination": "libcity/executor/scheduler.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/executor/__init__.py",
+    "destination": "libcity/executor/__init__.py",
+    "changes": "none; Register final executor only."
+  },
+  {
+    "source": "libcity/model/candidate_alignment.py",
+    "destination": "libcity/model/candidate_alignment.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/model/candidate_baselines.py",
+    "destination": "libcity/model/candidate_baselines.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/model/local_phrase_interval.py",
+    "destination": "libcity/model/local_phrase_interval.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/model/loss.py",
+    "destination": "libcity/model/loss.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/model/__init__.py",
+    "destination": "libcity/model/__init__.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/model/trajectory_embedding/BERT.py",
+    "destination": "libcity/model/trajectory_embedding/BERT.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/model/trajectory_embedding/__init__.py",
+    "destination": "libcity/model/trajectory_embedding/__init__.py",
+    "changes": "none; Register final cross-modal encoder only."
+  },
+  {
+    "source": "libcity/pipeline/pipeline.py",
+    "destination": "libcity/pipeline/pipeline.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/pipeline/__init__.py",
+    "destination": "libcity/pipeline/__init__.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/utils/argument_list.py",
+    "destination": "libcity/utils/argument_list.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/utils/utils.py",
+    "destination": "libcity/utils/utils.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/utils/__init__.py",
+    "destination": "libcity/utils/__init__.py",
+    "changes": "none"
+  },
+  {
+    "source": "libcity/__init__.py",
+    "destination": "libcity/__init__.py",
+    "changes": "none"
+  },
+  {
+    "source": "config/local_alignment_scratch_v1/bj.json",
+    "destination": "config/local_alignment_scratch_v1/bj.json",
+    "changes": "none"
+  },
+  {
+    "source": "config/local_alignment_scratch_v1/porto.json",
+    "destination": "config/local_alignment_scratch_v1/porto.json",
+    "changes": "none"
+  },
+  {
+    "source": "LICENSE",
+    "destination": "LICENSE",
+    "changes": "none"
+  },
+  {
+    "source": "setup_vocab.py",
+    "destination": "setup_vocab.py",
+    "changes": "none"
+  },
+  {
+    "source": "build_region_cache.py",
+    "destination": "build_region_cache.py",
+    "changes": "none"
+  },
+  {
+    "source": "trans_prob.py",
+    "destination": "trans_prob.py",
+    "changes": "none"
+  },
+  {
+    "source": "readme.md",
+    "destination": "docs/START_UPSTREAM_README.md",
+    "changes": "none"
+  },
+  {
+    "source": "scripts/test_local_alignment_hook_v1.py",
+    "destination": "scripts/test_local_alignment_hook_v1.py",
+    "changes": "none"
+  },
+  {
+    "source": "scripts/audit_spatial_interval_candidates_v1.py",
+    "destination": "scripts/audit_spatial_interval_candidates_v1.py",
+    "changes": "none"
+  },
+  {
+    "source": "scripts/local_time_audit_core.py",
+    "destination": "scripts/local_time_audit_core.py",
+    "changes": "none"
+  },
+  {
+    "source": "scripts/local_time_audit_native.py",
+    "destination": "scripts/local_time_audit_native.py",
+    "changes": "none"
+  },
+  {
+    "source": "scripts/prepare_local_alignment_joint_v1.py",
+    "destination": "scripts/prepare_local_alignment_joint_v1.py",
+    "changes": "none"
+  },
+  {
+    "source": "scripts/build_local_time_diag_pairs.py",
+    "destination": "scripts/build_local_time_diag_pairs.py",
+    "changes": "none"
+  },
+  {
+    "source": "scripts/build_local_time_train_pairs_v1.py",
+    "destination": "scripts/build_local_time_train_pairs_v1.py",
+    "changes": "none"
+  },
+  {
+    "source": "scripts/build_clean_semantic_text.py",
+    "destination": "scripts/build_clean_semantic_text.py",
+    "changes": "none"
+  },
+  {
+    "source": "scripts/selfcheck_downstream_ablation_v1.py",
+    "destination": "scripts/selfcheck_downstream_ablation_v1.py",
+    "changes": "Create cache2 before temporary fixture directory; no algorithm change."
+  },
+  {
+    "source": "scripts/summarize_downstream_ablation_v1.py",
+    "destination": "scripts/summarize_downstream_ablation_v1.py",
+    "changes": "none"
+  },
+  {
+    "source": "scripts/run_downstream_ablation_v1.py",
+    "destination": "scripts/run_downstream_ablation_v1.py",
+    "changes": "none"
+  },
+  {
+    "source": "scripts/score_downstream_predictions_v1.py",
+    "destination": "scripts/score_downstream_predictions_v1.py",
+    "changes": "none"
+  },
+  {
+    "source": "scripts/score_downstream_unified_v1.py",
+    "destination": "scripts/score_downstream_unified_v1.py",
+    "changes": "none; Keep final-run helper definitions; remove historical standalone experiment entry and unused helpers."
+  },
+  {
+    "source": "scripts/eval_upstream_final_v1.py",
+    "destination": "scripts/eval_upstream_final_v1.py",
+    "changes": "none; Keep final-run helper definitions; remove historical standalone experiment entry and unused helpers."
+  },
+  {
+    "source": "scripts/train_upstream_joint_downstream_v1.py",
+    "destination": "scripts/train_upstream_joint_downstream_v1.py",
+    "changes": "none; Keep final-run helper definitions; remove historical standalone experiment entry and unused helpers."
+  },
+  {
+    "source": "scripts/run_upstream_joint_retrain_v1.py",
+    "destination": "scripts/run_upstream_joint_retrain_v1.py",
+    "changes": "Supervision paths use data/supervision/{city} or TMG_SUPERVISION_ROOT; algorithm unchanged.; Keep final-run helper definitions; remove historical standalone experiment entry and unused helpers."
+  },
+  {
+    "source": "log2/write/st_symmetric_eval_20261215/evaluate.py",
+    "destination": "tools/direct_eval/evaluate.py",
+    "changes": "Public default paths data/direct_test and log2/st_direct_eval; scoring unchanged."
+  },
+  {
+    "source": "log2/write/st_symmetric_eval_20261215/run_parallel.sh",
+    "destination": "tools/direct_eval/run_parallel.sh",
+    "changes": "Delegate to public tools/run_direct_eval.sh launcher."
+  },
+  {
+    "source": "log2/write/st_symmetric_eval_20261215/selftest.py",
+    "destination": "tools/direct_eval/selftest.py",
+    "changes": "none"
+  },
+  {
+    "source": "log2/write/st_symmetric_eval_20261215/服务器执行说明.md",
+    "destination": "tools/direct_eval/服务器执行说明.md",
+    "changes": "Replace private historical path instructions with public release instructions."
+  },
+  {
+    "source": "log2/write/st_symmetric_eval_20261215/vendor/common.py",
+    "destination": "tools/direct_eval/vendor/common.py",
+    "changes": "none"
+  },
+  {
+    "source": "log2/write/st_symmetric_eval_20261215/vendor/direct_test.py",
+    "destination": "tools/direct_eval/vendor/direct_test.py",
+    "changes": "none; Keep final-run helper definitions; remove historical standalone experiment entry and unused helpers."
+  },
+  {
+    "source": "log2/write/st_symmetric_eval_20261215/vendor/legacy_time.py",
+    "destination": "tools/direct_eval/vendor/legacy_time.py",
+    "changes": "none"
+  },
+  {
+    "source": "log2/write/st_symmetric_eval_20261215/vendor/protocol.py",
+    "destination": "tools/direct_eval/vendor/protocol.py",
+    "changes": "none"
+  },
+  {
+    "source": "bj.json",
+    "destination": "bj.json",
+    "changes": "none"
+  },
+  {
+    "source": "porto.json",
+    "destination": "porto.json",
+    "changes": "none"
+  }
+]

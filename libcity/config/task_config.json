@@ -1,0 +1,9 @@
+{
+  "trajectory_embedding": {
+    "BERTCrossModalLM": {
+      "dataset_class": "CrossModalDataset",
+      "executor": "CrossModalExecutor",
+      "evaluator": "RetrievalEvaluator"
+    }
+  }
+}
